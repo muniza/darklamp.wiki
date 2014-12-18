@@ -37,7 +37,7 @@ When the light is darker, the lights get brighter. This is done using the atmega
 Details below:
 * [BOM](https://github.com/muniza/darklamp/blob/master/bom_lamp.csv)
 * [Code](https://github.com/muniza/darklamp/blob/master/code/lamp.ino)
-* Mechanical Design Files
+* [Mechanical Design Files](https://github.com/muniza/darklamp/blob/master/mechanical/Lamp_Total.zip?raw=true)
 * [Schematic in Eagle](https://github.com/muniza/darklamp/blob/master/darklamp.sch)
 
 Schematic is below:
