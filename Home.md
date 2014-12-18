@@ -12,8 +12,8 @@ Darklamp is a short project for MEAM516 - Advanced Mechatronics in Reactive Spac
 
 Video in the Dark (Click Image):
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=JBu5zk73yVA
-" target="_blank"><img src="http://img.youtube.com/vi/JBu5zk73yVA/0.jpg" 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=U2UCSsoTfro
+" target="_blank"><img src="http://img.youtube.com/vi/U2UCSsoTfro/0.jpg" 
 alt="Click for Video" width="720" height="540" border="10" /></a>
 
 Video in the Light (Click Image):
