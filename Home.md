@@ -1,6 +1,6 @@
 ***
 # About
-Darklamp is a short project for MEAM516 - Advanced Mechatronics in Reactive Spaces - taught by Professor Mark Yim. The lamp is powered by a USB cable and uses a light sensor to detect changes in ambient light. The darker it is, the more intense the light hence darklamp.
+Darklamp is a short project for MEAM516 - Advanced Mechatronics in Reactive Spaces - taught by Professor Mark Yim. The lamp is powered by a USB cable and uses a light sensor to detect changes in ambient light. The darker it is, the more intense the light hence darklamp. Interesting things happen when you mix light in the dark and vice versa!
 
 ### Team Members:
 * [Alfredo Muniz](https://github.com/muniza)
@@ -10,10 +10,22 @@ Darklamp is a short project for MEAM516 - Advanced Mechatronics in Reactive Spac
 ***
 # Gallery
 
-Video Demonstration:
+Video in the Dark (Click Image):
 
-## Design Renderings
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=U2UCSsoTfro
+" target="_blank"><img src="http://img.youtube.com/vi/U2UCSsoTfro/0.jpg" 
+alt="Click for Video" width="720" height="540" border="10" /></a>
 
+
+Video in the Light (Click Image):
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=mBCDM-dVmt8
+" target="_blank"><img src="http://img.youtube.com/vi/mBCDM-dVmt8/0.jpg" 
+alt="Click for Video" width="720" height="540" border="10" /></a>
+
+In the Dark:![Dark](https://github.com/muniza/darklamp/blob/master/lamp_dark.jpg)
+
+In the Light:![Light](https://github.com/muniza/darklamp/blob/master/lamp_light.jpg)
 
 ***
 # Technical Details
@@ -21,7 +33,7 @@ Video Demonstration:
 The system is rather simple as it consists of a microcontroller, neopixels, light sensor, acrylic rods, and a 3d printed shell
 ![System Overview](https://github.com/muniza/darklamp/blob/master/darklamp.png)
 
-When the light is darker, the lights get brighter. This is done using the atmega32u4 with the [Adafruit Neopixel Library](https://github.com/adafruit/Adafruit_NeoPixel) for Arduino. When the darkness reaches a specific threshold it will make a rainbow pattern. It is USB powered therefore can be used in a variety of places. 
+When the light is darker, the lights get brighter. This is done using the atmega32u4 with the [Adafruit Neopixel Library](https://github.com/adafruit/Adafruit_NeoPixel) for Arduino. When the darkness reaches a specific threshold for a time it will make a rainbow pattern. It is USB powered therefore can be used in a variety of places. 
 
 Details below:
 * [BOM](https://github.com/muniza/darklamp/blob/master/bom_lamp.csv)
