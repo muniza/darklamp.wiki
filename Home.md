@@ -22,6 +22,12 @@ Video in the Light (Click Image):
 " target="_blank"><img src="http://img.youtube.com/vi/mBCDM-dVmt8/0.jpg" 
 alt="Click for Video" width="720" height="540" border="10" /></a>
 
+Rendering Side:![Side](https://github.com/muniza/darklamp/blob/master/renderings/Lamp_SideView.JPG)
+
+Rendering Top:![Top](https://github.com/muniza/darklamp/blob/master/renderings/Lamp_TopView.JPG)
+
+Rendering Isometric:![Iso](https://github.com/muniza/darklamp/blob/master/renderings/Lamp_IsometricView.JPG)
+
 In the Dark:![Dark](https://github.com/muniza/darklamp/blob/master/lamp_dark.jpg)
 
 In the Light:![Light](https://github.com/muniza/darklamp/blob/master/lamp_light.jpg)
