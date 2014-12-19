@@ -50,5 +50,9 @@ Schematic is below:
 
 ![Schematic](https://github.com/muniza/darklamp/blob/master/darklamp_schematic.png)
 
+Board is below:
+
+![Board](https://github.com/muniza/darklamp/blob/master/renderings/board.png)
+
 ### Programming the Microcontrollers
 The atmega32u4 can be programmed by flashing hex files to it. We first need to install a few packages: `sudo apt-get install gcc-avr avrdude avr-libc dfu-programmer`. We are running the arduino ide which can be installed by `sudo apt-get install arduino-core`. Then we can get the adafruit neopixel library `git clone https://github.com/adafruit/Adafruit_NeoPixel` and add the library to our arduino library path. Then we can setup the arduino program to show us where the hex file is being produced by checking the `file->preferences->show verbose output during compilation`. We can then open the lamp.ino file and compile it. We should see a location `/tmp/build8192839214***/lamp.cpp.hex`. We can cd to that directory and run `sudo dfu-programmer atmega32u4 erase` and then `sudo dfu-programmer atmega32u4 flash lamp.cpp.hex`.
