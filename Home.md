@@ -44,6 +44,7 @@ Details below:
 * [BOM](https://github.com/muniza/darklamp/blob/master/bom_lamp.csv)
 * [Code](https://github.com/muniza/darklamp/blob/master/code/lamp.ino)
 * [Mechanical Design Files](https://github.com/muniza/darklamp/blob/master/mechanical/Lamp_Total.zip?raw=true)
+* [Board in Eagle](https://github.com/muniza/darklamp/blob/master/renderings/lamp_brd.brd)
 * [Schematic in Eagle](https://github.com/muniza/darklamp/blob/master/darklamp.sch)
 
 Schematic is below:
