@@ -3,7 +3,7 @@
 Darklamp is a short project for MEAM516 - Advanced Mechatronics in Reactive Spaces - taught by Professor Mark Yim. The lamp is powered by a USB cable and uses a light sensor to detect changes in ambient light. The darker it is, the more intense the light hence darklamp. Interesting things happen when you mix light in the dark and vice versa!
 
 ### Team Members:
-* [Alfredo Muniz](https://github.com/muniza)
+* [Alfredo Muniz](http://muniza.github.io)
 * [Sade Oba](http://www.sadeoba.com/)
 * [Nicholas LaBarbera](https://github.com/nlab)
  
